@@ -1,0 +1,9 @@
+# Personal, machine-specific Claude notes
+CLAUDE.local.md
+# Data and pipeline outputs (these live in $OP_WORK, never in git)
+*.h5ad
+.nextflow/
+.nextflow.log*
+work/
+nextflow_work/
+op_work/
