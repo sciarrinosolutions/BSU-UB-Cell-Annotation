@@ -122,7 +122,7 @@ pipeline/run_benchmark.sh "cellxgene_census/dkd" "logistic_regression,multilayer
 
 This builds the method images on first use, runs logistic regression, the multilayer perceptron and the three controls (`majority_vote`, `random_labels`, `true_labels`), and computes the metrics. Results go to `~/op_work/results/dkd_repro_lr_mlp/score_uns.yaml`.
 
-> **Do not run `knn`.** It is not one of the project's 5 methods (see "Methods in scope" in [CLAUDE.md](CLAUDE.md)). Our first reproduction used it only as a validation check.
+> **Do not run `knn`.** It is not one of the project's 5 methods (see "Methods in scope" in [SKILL.md](SKILL.md)). Our first reproduction used it only as a validation check.
 
 ## 8. Compare with the expected results
 
